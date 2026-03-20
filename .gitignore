@@ -1,0 +1,50 @@
+miniconda3/
+miniconda3/
+# Ignorar ambientes Miniconda/Conda
+miniconda3/
+env/
+.conda/
+.venv/
+
+# Ignorar caches e temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+
+# Ignorar arquivos de build
+build/
+dist/
+*.egg-info/
+
+
+# Ignorar ambiente Conda dentro de meuProjeto
+meuProjeto/
+
+# Ignorar caches e temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build e pacotes
+build/
+dist/
+*.egg-info/
+
+
+# Ignorar ambiente Conda
+meuProjeto/
+
+# Ignorar caches e temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build e pacotes
+build/
+dist/
+*.egg-info/
