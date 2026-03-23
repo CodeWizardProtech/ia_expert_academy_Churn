@@ -1,29 +1,14 @@
-miniconda3/
-miniconda3/
-# Ignorar ambientes Miniconda/Conda
-miniconda3/
+# Ambientes Conda/Python
 env/
-.conda/
+venv/
 .venv/
-
-# Ignorar caches e temporários
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.swp
-*.swo
-
-# Ignorar arquivos de build
-build/
-dist/
-*.egg-info/
-
-
-# Ignorar ambiente Conda dentro de meuProjeto
+miniconda3/
 meuProjeto/
 
-# Ignorar caches e temporários
+# Jupyter
+.ipynb_checkpoints/
+
+# Python caches
 __pycache__/
 *.pyc
 *.pyo
@@ -34,17 +19,10 @@ build/
 dist/
 *.egg-info/
 
-
-# Ignorar ambiente Conda
-meuProjeto/
-
-# Ignorar caches e temporários
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build e pacotes
-build/
-dist/
-*.egg-info/
+# VSCode
+.vscode/
+meuProjeto
+meus_arquivos/
+apps.py
+src/encoder.py
+encoder.py
